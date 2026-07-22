@@ -32,5 +32,3 @@ key required.
 5. `narrate.py` sends the finished story to gTTS and saves an `.mp3`.
 6. `app.py` is the Streamlit front end: pick an accent and how many tales
    to ground on, type a request, generate, then narrate.
-
-## Project layout
