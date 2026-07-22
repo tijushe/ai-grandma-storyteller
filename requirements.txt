@@ -1,0 +1,11 @@
+# AI Grandma v2 — RAG folklore storyteller
+# Tested with Python 3.10/3.11. Install with: pip install -r requirements.txt
+
+sentence-transformers>=2.7.0   # embeddings (all-MiniLM-L6-v2)
+faiss-cpu>=1.8.0                # vector store
+transformers>=4.42.0            # local LLM for narration
+torch>=2.2.0                    # backend for transformers/sentence-transformers
+accelerate>=0.30.0              # helps transformers load models efficiently on CPU
+gTTS>=2.5.0                     # text-to-speech narration
+streamlit>=1.35.0               # web UI
+numpy>=1.26.0
